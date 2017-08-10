@@ -1,0 +1,9 @@
+
+Some specific events in your life call for intense merrymaking and celebrating without any inhibitions so that you can remember the occasions throughout your life, as these are once-in-a-lifetime affairs. For instance, your bachelor or bachelorette party or your wedding is an occasion that is generally a one-shot affair, never to be repeated. Though there are umpteen ways in which you can make such events memorable, one excellent way of making them striking and salient is to rent a limo car or bus. 
+
+Hiring a Cadillac stretch limousine or a Mercedes Benz limo bus for your exclusive wedding party can heighten the appeal of the event by several notches. Just imagine stepping out of a Hummer limo with your wife to be and climbing up the stairs of the church to take marriage vows or having your intimate guests ferried to the wedding venue in a Lincoln Continental limousine. There used to be a time when riding a limo used to be the sole preserve of the wealthy and famous.
+
+Nowadays, stepping inside a limo is very much within the reach of ordinary mortals and the man (or the woman for that matter) on the street. Aggressive competition between and amongst the several limo rental agencies in South Bend for garnering a larger slice of the market pie has led to a downward revision of the rates for hiring a limousine. The intense competition amongst different limo hire outfits to offer quality service at down-to-earth rates have led to a considerable jump in the total number of bookings in South Bend in the past few years.
+
+[A1 Limousines](http://www.anaheimpartybusrental.com/) is an established limo rental company located in South Bend that maintains a ready fleet of limo buses and cars which can be hired for airport transfers, wedding parties, corporate meetings, bachelor/bachelorette, and prom parties.
+
